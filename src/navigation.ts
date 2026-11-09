@@ -11,7 +11,7 @@ export const headerData = {
         { text: 'Apps Móviles', href: getPermalink('/homes/mobile-app') },
         { text: 'Automatizaciones', href: getPermalink('/automatizaciones') },
         { text: 'Landing Pages', href: getPermalink('/landing/lead-generation') },
-        { text: 'UX/UI y Producto', href: getPermalink('/about#uiux-producto') },
+        { text: 'UX/UI y Producto', href: `${getPermalink('/about')}#uiux-producto` },
       ],
     },
     { text: 'Startups', href: getPermalink('/homes/startup') },

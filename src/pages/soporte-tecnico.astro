@@ -11,11 +11,11 @@ const options = [
 ];
 ---
 <FadeLayout title="Reparación y mantenimiento de computadoras en Tampico" description="Diagnóstico, mantenimiento y reparación de computadoras en Tampico, Ciudad Madero y Altamira. Taller con o sin cita, visitas y asistencia remota.">
-  <section class="fade-hero"><div class="fade-shell"><p class="fade-kicker">Soporte técnico · {cities}</p><h1>Reparación de computadoras en Tampico</h1><p class="fade-lead">Atendemos laptops, equipos de escritorio, PC gamer y equipos todo en uno en Tampico, Ciudad Madero y Altamira. Trae tu computadora al taller con o sin cita.</p><div class="fade-actions"><a class="fade-btn" href={whatsapp('Hola, quiero consultar por el diagnóstico de mi equipo.')}>Consultar por WhatsApp</a><a class="fade-btn secondary" href="/contact">Ver horario y ubicación</a></div></div></section>
+  <section class="fade-hero"><div class="fade-shell"><p class="fade-kicker">Soporte técnico · {cities}</p><h1>Reparación de computadoras en Tampico</h1><p class="fade-lead">Atendemos laptops, equipos de escritorio, PC gamer y equipos todo en uno en Tampico, Ciudad Madero y Altamira. Trae tu computadora al taller con o sin cita.</p><div class="fade-actions"><a class="fade-btn" href={whatsapp('Hola, quiero consultar por el diagnóstico de mi equipo.')}>Consultar por WhatsApp</a><a class="fade-btn secondary" href="/contact/">Ver horario y ubicación</a></div></div></section>
   <section class="fade-section"><div class="fade-shell">
     <div class="fade-head"><p class="fade-kicker">Diagnóstico · {priceOf('D01')} MXN por equipo</p><h2>Mantenimiento y reparación de laptops y PC</h2><p class="fade-lead">Revisamos la falla y te damos un presupuesto antes de reparar.</p></div>
     <div class="fade-grid">{options.map(([name, description, id]) => <article class="fade-card"><h3>{name}</h3><p>{description}</p><strong class="fade-number">Desde {priceOf(id)} MXN</strong></article>)}</div>
-    <div class="fade-actions"><a class="fade-btn secondary" href="/pricing">Consultar catálogo y precios</a></div>
+    <div class="fade-actions"><a class="fade-btn secondary" href="/pricing/">Consultar catálogo y precios</a></div>
   </div></section>
   <section class="fade-section fade-tint" aria-labelledby="cobertura-soporte">
     <div class="fade-shell">
@@ -25,8 +25,8 @@ const options = [
         <p>El taller está en Tampico y recibe laptops y computadoras de escritorio con o sin cita. Si estás en Ciudad Madero o Altamira, puedes traer tu equipo o preguntar por visita o recolección según tu domicilio.</p>
       </div>
       <div class="fade-actions">
-        <a class="fade-btn" href="/contact">Ver ubicación y horario del taller</a>
-        <a class="fade-btn secondary" href="/pricing#soporte">Ver precios de mantenimiento y reparación</a>
+        <a class="fade-btn" href="/contact/">Ver ubicación y horario del taller</a>
+        <a class="fade-btn secondary" href="/pricing/#soporte">Ver precios de mantenimiento y reparación</a>
       </div>
     </div>
   </section>
