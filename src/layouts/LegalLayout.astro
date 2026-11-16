@@ -1,0 +1,58 @@
+---
+import FadeLayout from '~/layouts/FadeLayout.astro';
+
+interface Props {
+  frontmatter: {
+    title: string;
+    description: string;
+  };
+}
+
+const { frontmatter } = Astro.props;
+const pages = [
+  ['Privacidad', '/privacy/'],
+  ['Términos y condiciones', '/terms/'],
+  ['Eliminación de datos', '/delete/'],
+];
+---
+
+<FadeLayout title={frontmatter.title} description={frontmatter.description}>
+  <section class="legal-page mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8 lg:py-20">
+    <nav aria-label="Información legal" class="mb-8 flex flex-wrap gap-x-6 gap-y-3 text-sm">
+      {
+        pages.map(([label, href]) => (
+          <a
+            class="underline underline-offset-4"
+            href={href}
+            aria-current={Astro.url.pathname === href ? 'page' : undefined}
+          >
+            {label}
+          </a>
+        ))
+      }
+    </nav>
+    <h1 class="text-3xl font-bold tracking-tight sm:text-5xl">{frontmatter.title}</h1>
+    <div class="prose mt-8 max-w-none prose-headings:scroll-mt-8 prose-a:underline prose-a:underline-offset-4">
+      <slot />
+    </div>
+  </section>
+</FadeLayout>
+
+<style>
+  .legal-page :global(h1) {
+    font-size: clamp(2rem, 5vw, 3rem);
+    overflow-wrap: anywhere;
+  }
+  .legal-page :global(.prose h2) {
+    margin-top: 2em;
+    margin-bottom: 0.8em;
+    font-size: clamp(1.4rem, 3vw, 1.8rem);
+    line-height: 1.3;
+  }
+  .legal-page :global(.prose p) {
+    margin-block: 1em;
+  }
+  .legal-page :global(.prose a) {
+    overflow-wrap: anywhere;
+  }
+</style>

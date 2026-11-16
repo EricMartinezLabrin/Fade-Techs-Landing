@@ -45,12 +45,14 @@ export const footerData = {
       links: [
         { text: 'Términos', href: getPermalink('/terms') },
         { text: 'Privacidad', href: getPermalink('/privacy') },
+        { text: 'Eliminación de datos', href: getPermalink('/delete') },
       ],
     },
   ],
   secondaryLinks: [
     { text: 'Términos', href: getPermalink('/terms') },
     { text: 'Política de Privacidad', href: getPermalink('/privacy') },
+    { text: 'Eliminación de datos', href: getPermalink('/delete') },
   ],
   socialLinks: [],
   footNote: `Fade Technologies · Desarrollo web y apps móviles.`,
